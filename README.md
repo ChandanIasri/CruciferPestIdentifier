@@ -236,3 +236,4 @@ The software is intended for research and AI-assisted
 insect pest identification. Its predictions should not
 be considered a substitute for expert diagnosis or
 validated crop protection recommendations.
+"# CruciferPestIdentifier" 
