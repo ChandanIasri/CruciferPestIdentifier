@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 21
+names: ['Bee', 'Cabbage_Looper_Adult', 'Cabbage_Looper_Larva', 'Cabbage_Webworm_Adult', 'Coccinellid_Beetle', 'Crucifer_Flea_Beetle', 'Crucifer_Leaf_Webber_Adult', 'Diamond_Back_Moth_Adult', 'Diamond_Back_Moth_Damage', 'Diamond_Back_Moth_Larva', 'Flea_Beetle_Damage', 'Mirid_Bug', 'Mustard_Aphid', 'Mustard_Dolycoris_Bug', 'Mustard_Sawfly_Adult', 'Mustard_Sawfly_Damage', 'Mustard_Sawfly_Larva', 'Painted_Bug', 'Striped_Flea_Beetle', 'Syrphid_Fly', 'Tobacco_Caterpillar']
+
+roboflow:
+  workspace: sourav-chakrabarty-b5rds
+  project: insects-of-crucifers
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sourav-chakrabarty-b5rds/insects-of-crucifers/dataset/1

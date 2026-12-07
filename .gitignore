@@ -1,0 +1,37 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm configuration
+.idea/
+
+# Build files
+build/
+dist/
+*.exe
+*.zip
+
+# Application-generated outputs
+outputs/
+*.log
+
+# Backup files
+app_backup.py
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Credentials and configuration
+.env
+.env.*
+*.pem
+*.key
+*.onnx
